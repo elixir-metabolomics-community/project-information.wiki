@@ -1,6 +1,6 @@
 # Project wiki
 
 ## Use-cases
-* Tomato use-case
-* Human use-case
-* Lipids use-case
+* [Tomato use-case](https://github.com/elixir-metabolomics-community/project-information/wiki/identification-usecase-tomato)
+* [Human use-case](https://github.com/elixir-metabolomics-community/project-information/wiki/identification-usecase-human)
+* [Lipids use-case](https://github.com/elixir-metabolomics-community/project-information/wiki/identification-usecase-lipids)

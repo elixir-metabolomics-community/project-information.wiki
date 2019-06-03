@@ -1,1 +1,1 @@
-# Usecase Human
+# Use-case Human

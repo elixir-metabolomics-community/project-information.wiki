@@ -1,2 +1,2 @@
-# Usecase Tomato
+# Use-case Tomato
 
