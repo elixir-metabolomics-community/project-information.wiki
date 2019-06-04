@@ -6,6 +6,26 @@ from Tomato deposited in the ELIXIR deposition database MetaboLights.
 
 # Data Descriptors
 
+https://www.ebi.ac.uk/metabolights/MTBLS37
+
+## [MTBLS38](https://www.ebi.ac.uk/metabolights/MTBLS38): Metabolite Standards for the development and validation of MassCascade
+
+A collection of biologically-relevant plant metabolite standards. The standards are fully semantically annotated with peak information, ChEBI identifiers, and chemical ontology. The standards were acquired the same high-resolution LC-MS/MS Orbitrap instrument as MTBLS37.
+
+### Mass spectrometry protocol
+
+The compounds were detected using a Thermo LTQ Velos Orbitrap mass spectrometer operating in positive and negative Electrospray ionization (ESI) mode at a resolution of 30,000 with a scan range from 85-900 m/z and 95-900 m/z respectively. MS/MS spectra were obtained in a data dependent manner through higher-energy collisional dissociation (HCD, normalized collision energy: 50.0) at a resolution of 7,500: The two most intense mass spectral peaks detected in each scan were fragmented to give MS2 spectra (100-900 m/z). Full scan data was acquired in FT (accurate mass) mode, MS/MS spectra were acquired in centroid mode. 
+
+### Data files
+
+This study provides LC-MS and LC-MS/MS data in one mzML file per authentic standard and ionisation mode in [ftp://ftp.ebi.ac.uk/.../MTBLS38](ftp://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS38). 
+Each `*.mzML` raw data file comes with an mzTab-1.0 file `*.mzTab`, providing the retention time and MS/MS peak lists. The `m_metabolite standards_metabolite profiling_mass spectrometry_v2_maf.tsv` contains all information on the 42 standards in pos-mode, while `m_metabolite standards for the development and validation of masscascade_metabolite profiling_mass spectrometry_v2_maf` the 28 standards in neg mode. 
+
+### Special Challenge
+
+Among the data sets in this use case, this study is actually the simplest to process. 
+The retention time of the authentic standards is known, there should be little-to-no co-isolation. 
+
 ## [MTBLS297](https://www.ebi.ac.uk/metabolights/MTBLS297): Multiomics of tomato glandular trichomes reveals distinct features of central carbon metabolism supporting high productivity of specialized metabolites
 
 Glandular trichomes are metabolic cell factories with the capacity to produce large quantities of secondary metabolites. We performed comparative metabolomics, transcriptomics and proteomics of glandular trichomes and leaves from a cultivated (Solanum lycopersicum LA4024) and a wild (Solanum habrochaites LA1777) tomato accession.
