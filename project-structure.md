@@ -17,9 +17,9 @@
 
 The use cases should always be leading to provide real-world, usable, and most important useful workflows for users dealing with metabolite identification.
 
-* **UC1**: [Tomato](https://github.com/elixir-metabolomics-community/project-information/wiki/identification-usecase-tomato) including publicly available data set(s).
-* **UC2**: [Human](https://github.com/elixir-metabolomics-community/project-information/wiki/identification-usecase-human) including publicly available data set(s).
-* **UC3**: [Lipids](https://github.com/elixir-metabolomics-community/project-information/wiki/identification-usecase-lipids) including publicly available data set(s).
+* [x] **UC1**: [Tomato](https://github.com/elixir-metabolomics-community/project-information/wiki/identification-usecase-tomato) including publicly available data set(s).
+* [ ] **UC2**: [Human](https://github.com/elixir-metabolomics-community/project-information/wiki/identification-usecase-human) including publicly available data set(s).
+* [ ] **UC3**: [Lipids](https://github.com/elixir-metabolomics-community/project-information/wiki/identification-usecase-lipids) including publicly available data set(s).
 
 ### Milestones
 
