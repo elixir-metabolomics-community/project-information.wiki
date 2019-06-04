@@ -1,0 +1,1 @@
+![workgroup structure](img/workgroups.png)
