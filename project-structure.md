@@ -1,10 +1,10 @@
 # Workgroups
 
-* Management: planning, hosting hangouts/meetings, reporting **(WG1)**
-* Use cases: provide clear understanding, list challenges/risks, provide input (meta)data and define expected results/output. **(WG2)**
-* Workflow description (mix **WG2/WG3**), provide blueprint workflows/CWL/WDL, etc. **(WG3)**
-* Tools, packaging, re-usable/producible. **(WG4)**
-* Implementation(s): link with other ELIXIR implementation networks such as Galaxy, Cloud infra (EOSC) etc. < provide input to **WG4** about required workflow setups/definitions. **(WG5)**
+* **Management**: planning, hosting hangouts/meetings, reporting **(WG1)**
+* **Use cases**: provide clear understanding, list challenges/risks, provide input (meta)data and define expected results/output. **(WG2)**
+* **Workflows**: descriptions (mix **WG2/WG3**), provide blueprint workflows/CWL/WDL, etc. **(WG3)**
+* **Tools**: packaging, re-usable/producible. **(WG4)**
+* **Implementation(s)**: link with other ELIXIR implementation networks such as Galaxy, Cloud infra (EOSC) etc. < provide input to **WG4** about required workflow setups/definitions. **(WG5)**
 
 ![workgroup structure](img/workgroups.png)
 
