@@ -6,8 +6,6 @@ from Tomato deposited in the ELIXIR deposition database MetaboLights.
 
 # Data Descriptors
 
-https://www.ebi.ac.uk/metabolights/MTBLS37
-
 ## [MTBLS38](https://www.ebi.ac.uk/metabolights/MTBLS38): Metabolite Standards for the development and validation of MassCascade
 
 A collection of biologically-relevant plant metabolite standards. The standards are fully semantically annotated with peak information, ChEBI identifiers, and chemical ontology. The standards were acquired the same high-resolution LC-MS/MS Orbitrap instrument as MTBLS37.
@@ -21,10 +19,28 @@ The compounds were detected using a Thermo LTQ Velos Orbitrap mass spectrometer 
 This study provides LC-MS and LC-MS/MS data in one mzML file per authentic standard and ionisation mode in [ftp://ftp.ebi.ac.uk/.../MTBLS38](ftp://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS38). 
 Each `*.mzML` raw data file comes with an mzTab-1.0 file `*.mzTab`, providing the retention time and MS/MS peak lists. The `m_metabolite standards_metabolite profiling_mass spectrometry_v2_maf.tsv` contains all information on the 42 standards in pos-mode, while `m_metabolite standards for the development and validation of masscascade_metabolite profiling_mass spectrometry_v2_maf` the 28 standards in neg mode. 
 
+In addition to the data on MetaboLights, there are 59 records on [MassBank](https://massbank.eu/MassBank/Result.jsp?type=rcdidx&idxtype=site&srchkey=MetaboLights), so there should be near-exact matches when comparing 
+MS/MS spectra from the raw files to a MassBank query.
+
 ### Special Challenge
 
 Among the data sets in this use case, this study is actually the simplest to process. 
 The retention time of the authentic standards is known, there should be little-to-no co-isolation. 
+
+## [MTBLS36](https://www.ebi.ac.uk/metabolights/MTBLS36): Metabolic differences in ripening of Solanum lycopersicum 'Ailsa Craig' and three monogenic mutants
+
+Application of mass spectrometry enables the detection of metabolic differences between groups of related organisms. Differences in the metabolic fingerprints of wild-type Solanum lycopersicum and three monogenic mutants, ripening inhibitor (rin), non-ripening (nor) and Colourless non-ripening (Cnr), of tomato are captured with regard to ripening behaviour. A high-resolution tandem mass spectrometry system coupled to liquid chromatography produced a time series of the ripening behaviour at discrete intervals with a focus on changes post-anthesis. Internal standards and quality controls were used to ensure system stability. 
+
+### Mass spectrometry protocol
+Identical to MTBLS38 above. Annotation of LC-MS/MS metabolite peaks was performed by searching two mass spectral libraries; Thermo MassFrontier ver 5 mass spectral MS-MS library and an in-house prepared mass spectral library (reference compounds available at MTBLS38). 
+
+### Data files
+This study contains a rather large number of 223 mzML files in negative mode, with 93 compounds annotated in `m_esb tomato_metabolite profiling_mass spectrometry-1_v2_maf.tsv` and 219 mzML files in positive mode with 18 compounds annotated in `m_esb tomato_metabolite profiling_mass spectrometry_v2_maf.tsv`.
+In particular, there are 89 `*TomQC.mzML` files of the pooled in-house standard tomato reference was prepared from the shop bought Angelle variety. 
+
+### Special Challenge
+
+This study represents the *actual* use case we are targeting: There are `*.mzML` files, where metabolite profiling followed by some biostatistics reveals "interesting" features. The MS/MS spectra acquired in data-dependent acquisition (DDA) mode can provide structural information if checked against spectral libraries or /in-silico/ tools. 
 
 ## [MTBLS297](https://www.ebi.ac.uk/metabolights/MTBLS297): Multiomics of tomato glandular trichomes reveals distinct features of central carbon metabolism supporting high productivity of specialized metabolites
 
