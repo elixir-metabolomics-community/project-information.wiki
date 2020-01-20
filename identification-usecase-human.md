@@ -2,7 +2,7 @@
 
 # Data Descriptors
 
-## [MTBLS749](https://www.ebi.ac.uk/metabolights/MTBLS749): Alterations in the tyrosine and phenylalanine pathways revealed by biochemical profiling in cerebrospinal fluid of Huntington’s disease subjects ([doi: 10.1038/s41598-019-40186-5](https://dx.doi.org/10.1038%2Fs41598-019-40186-5))
+## [MTBLS749](https://www.ebi.ac.uk/metabolights/MTBLS749): Alterations in the tyrosine and phenylalanine pathways revealed by biochemical profiling in cerebrospinal fluid of Huntington’s disease subjects ([doi: 10.1038/s41598-019-40186-5](https://doi.org/10.1038%2Fs41598-019-40186-5))
 
   
 
