@@ -6,6 +6,8 @@
 
 ### Aim Study
 
+This study "reports a method that enables automated data-dependent acquisition of lipid tandem mass spectrometry data in parallel with a high-resolution mass spectrometry imaging experiment. The method does not increase the total image acquisition time and is combined with automatic structural assignment. This lipidome-per-pixel approach automatically identified and validated 104 unique molecular lipids and their spatial locations from rat cerebellar tissue" (text from MetaboLights).
+
 ### Mass spectrometry protocols
 
 ### Experimental design and data files
