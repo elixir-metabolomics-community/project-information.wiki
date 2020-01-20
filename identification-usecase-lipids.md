@@ -15,3 +15,5 @@ This study "reports a method that enables automated data-dependent acquisition o
 ### Data processing and Metabolite Annotation/Identification
 
 ### Challenge
+
+Typical example challenges with lipidomics data sets are the lipid classes. For example, MetaboLights shows for one of the assays `HexCer 18:1;2/24:0` as metabolite identity. 
