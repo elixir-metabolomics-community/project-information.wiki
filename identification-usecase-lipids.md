@@ -25,5 +25,6 @@ Typical example challenges with lipidomics data sets are the lipid classes. For 
    * ChEBI bug reports
       * https://github.com/ebi-chebi/ChEBI/issues/3737 [Egon] (bad data copied into MetaboLights)
 * Metadata improved to support the MetaboLights data downloader tool [Steffen/Jo with Shane Ellis]
+* WikiPathways lipid pathways (with LIPIDMAPS) with Rhea annotation on interactions [Denise]
 
 
