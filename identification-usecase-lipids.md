@@ -17,3 +17,11 @@ This study "reports a method that enables automated data-dependent acquisition o
 ### Challenge
 
 Typical example challenges with lipidomics data sets are the lipid classes. For example, MetaboLights shows for one of the assays `HexCer 18:1;2/24:0` as metabolite identity. This lipid class is not found in ChEBI. Others are, but still are a class of compounds, like CHEBI:72091.
+
+### Output
+
+* Work with LIPID MAPS on more lipid classes in BridgeDb (via Wikidata)
+* Community interaction
+   * ChEBI bug reports
+      * https://github.com/ebi-chebi/ChEBI/issues/3737
+
