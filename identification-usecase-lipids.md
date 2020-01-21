@@ -20,8 +20,10 @@ Typical example challenges with lipidomics data sets are the lipid classes. For 
 
 ### Output
 
-* Work with LIPID MAPS on more lipid classes in BridgeDb (via Wikidata)
+* Work with LIPIDMAPS on more lipid classes in BridgeDb (via Wikidata) [Egon]
 * Community interaction
    * ChEBI bug reports
-      * https://github.com/ebi-chebi/ChEBI/issues/3737
+      * https://github.com/ebi-chebi/ChEBI/issues/3737 [Egon] (bad data copied into MetaboLights)
+* Metadata improved to support the MetaboLights data downloader tool [Steffen/Jo with Shane Ellis]
+
 
